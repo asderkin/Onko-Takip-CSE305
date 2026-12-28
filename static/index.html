@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ef">
+  <title>Onko-Takip</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">O<span>+</span></span>
+        Onko-Takip
+      </a>
+      <nav aria-label="Ana menü">
+        <a href="#home" data-nav="home">Ana ekran</a>
+        <a href="#profile" data-nav="profile">Profil</a>
+        <a href="#records" data-nav="records">Kayıtlar</a>
+      </nav>
+      <div id="profile-picker" class="profile-picker" hidden>
+        <label for="selected-profile">Aktif profil</label>
+        <select id="selected-profile"></select>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="shell main">
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div id="view"></div>
+  </main>
+</body>
+</html>
