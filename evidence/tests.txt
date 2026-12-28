@@ -1,0 +1,64 @@
+test_US04_source (__main__.Acceptance.test_US04_source) ... 127.0.0.1 - - [28/Dec/2026 14:18:22] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:22] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:22] "POST /api/patients/1/documents HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:22] "GET /api/patients/1/documents/1 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 14:18:22] "GET /api/patients/1/documents/1/image HTTP/1.1" 200 -
+ok
+test_US05_invalid (__main__.Acceptance.test_US05_invalid) ... 127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients/1/documents HTTP/1.1" 400 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "GET /api/patients/1/documents HTTP/1.1" 200 -
+ok
+test_US05_order_and_links (__main__.Acceptance.test_US05_order_and_links) ... 127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients/1/documents HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients/1/documents HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients/1/documents HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "POST /api/patients/1/documents HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "GET /api/patients/1/documents HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "GET /api/patients/1/documents/3 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "GET /api/patients/1/documents/4 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "GET /api/patients/1/documents/2 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 14:18:23] "GET /api/patients/1/documents/1 HTTP/1.1" 200 -
+ok
+test_legacy_migration (__main__.Acceptance.test_legacy_migration) ... 127.0.0.1 - - [28/Dec/2026 14:18:24] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:24] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:24] "POST /api/patients/1/documents HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:24] "GET /api/patients/1/documents/1 HTTP/1.1" 200 -
+ok
+test_ownership (__main__.Acceptance.test_ownership) ... 127.0.0.1 - - [28/Dec/2026 14:18:25] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:25] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:25] "POST /api/patients/1/documents HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:25] "GET /api/patients/2/documents HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 14:18:25] "GET /api/patients/2/documents/1 HTTP/1.1" 404 -
+127.0.0.1 - - [28/Dec/2026 14:18:25] "GET /api/patients/2/documents/1/image HTTP/1.1" 404 -
+ok
+test_profile (__main__.Acceptance.test_profile) ... 127.0.0.1 - - [28/Dec/2026 14:18:25] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:25] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:25] "PUT /api/patients/1 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 14:18:25] "GET /api/patients HTTP/1.1" 200 -
+ok
+test_windows_ocr (__main__.Acceptance.test_windows_ocr) ... 127.0.0.1 - - [28/Dec/2026 14:18:26] "POST /api/patients HTTP/1.1" 201 -
+127.0.0.1 - - [28/Dec/2026 14:18:26] "POST /api/patients HTTP/1.1" 201 -
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 5.304s
+
+OK
+tr SAMPLE REPORT
+Synthetic record for a classroom demo
+Patient code: DEMO-OOI
+Document date: 10 December 2026
+Document type: Imaging report
+Status: Follow-up record
+tr ONKO-TAKIP / DEMO-OOI
+Rapor tarihi 2026-11-10
+ölçüm 12,5 mm
+Göğüs
+KURGUSAL TEST BELGESİ
+tr ONKO-TAKIP / DEMO-OOI
+Rapor tarihi 2026-12-12
+ölçüm 12,5 mm
+Göğüs
+KURGUSAL TEST BELGESİ
